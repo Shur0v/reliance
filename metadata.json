@@ -1,0 +1,7 @@
+{
+  "name": "Reliance Care Solutions",
+  "description": "Compassionate home care and youth services in Northwest Ohio. Trusted support for families, individuals, and children.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
